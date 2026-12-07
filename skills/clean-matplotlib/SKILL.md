@@ -1,9 +1,9 @@
 ---
-name: anti-matplotlib-slop
+name: clean-matplotlib
 description: Eliminate default Matplotlib slop—enforce colorblind-safe Okabe-Ito palettes, restrained spines, clean typography, script linting, publication-grade SVG/PNG export, and LaTeX booktabs tables.
 ---
 
-# Anti-Matplotlib-Slop
+# Clean Matplotlib
 
 Default Matplotlib plots look like unedited homework: cramped legends, heavy 4-sided boxes, `jet`/rainbow colormaps, pie charts, and tiny unreadable fonts. Follow this craft guide and `scripts/pub_style.py` before saving any chart or results table.
 
@@ -14,13 +14,13 @@ Default Matplotlib plots look like unedited homework: cramped legends, heavy 4-s
 3. **Never Use Pie Charts:** Replace pie charts with sorted horizontal bar charts and direct value labels.
 4. **Lint Plot Scripts Automatically:**
    ```bash
-   python skills/anti-matplotlib-slop/scripts/pub_style.py lint path/to/plot.py
+   python skills/clean-matplotlib/scripts/pub_style.py lint path/to/plot.py
    ```
 5. **Turn Benchmark CSVs Into Paper-Ready `booktabs` LaTeX Tables:**
    ```bash
-   python skills/anti-matplotlib-slop/scripts/pub_style.py latex-table results.csv --bold-max F1,ROC_AUC --bold-min Latency_ms
+   python skills/clean-matplotlib/scripts/pub_style.py latex-table results.csv --bold-max F1,ROC_AUC --bold-min Latency_ms
    ```
 6. **Generate Before/After Comparison Visual:**
    ```bash
-   python skills/anti-matplotlib-slop/scripts/pub_style.py demo --out assets/before_after_plot.png
+   python skills/clean-matplotlib/scripts/pub_style.py demo --out assets/before_after_plot.png
    ```

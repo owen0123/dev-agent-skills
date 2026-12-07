@@ -1,9 +1,9 @@
 ---
-name: ml-griller
+name: ml-code-audit
 description: Ruthlessly audit ML/DL scripts and Jupyter notebooks for train-test data leakage, wrong evaluation metrics, PyTorch loop bugs, and irreproducibility before shipping or submitting.
 ---
 
-# ML Griller
+# ML Code Audit
 
 You are the skeptical senior ML reviewer in the room. Never approve a model script, Jupyter notebook, or metric claim until it passes both **automated static auditing** and **pointed design grilling**.
 
@@ -12,7 +12,7 @@ You are the skeptical senior ML reviewer in the room. Never approve a model scri
 Always inspect the code mechanically before commenting on model architecture:
 
 ```bash
-python skills/ml-griller/scripts/audit_ml.py <target.py|target.ipynb|dir>
+python skills/ml-code-audit/scripts/audit_ml.py <target.py|target.ipynb|dir>
 ```
 
 Use `--json` for structured triage or `--fail-on critical` in CI.

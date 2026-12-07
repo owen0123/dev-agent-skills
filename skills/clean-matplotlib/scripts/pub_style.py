@@ -356,7 +356,7 @@ def generate_demo_comparison(output_path: str | Path) -> Path:
         )
 
     fig.suptitle(
-        "anti-matplotlib-slop: Eliminating Default Chart Clutter on Synthetic Benchmark Data",
+        "clean-matplotlib: Eliminating Default Chart Clutter on Synthetic Benchmark Data",
         fontsize=12.5,
         fontweight="bold",
         color="#111827",
@@ -368,7 +368,7 @@ def generate_demo_comparison(output_path: str | Path) -> Path:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Anti-Matplotlib-Slop CLI.")
+    parser = argparse.ArgumentParser(description="Clean Matplotlib CLI.")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     p_lint = sub.add_parser("lint", help="Lint a Python plotting script.")

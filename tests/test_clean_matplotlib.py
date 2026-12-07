@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "skills" / "anti-matplotlib-slop" / "scripts"))
+sys.path.insert(0, str(ROOT / "skills" / "clean-matplotlib" / "scripts"))
 
 import pub_style  # noqa: E402
 

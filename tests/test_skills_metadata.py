@@ -9,7 +9,7 @@ SKILLS_DIR = ROOT / "skills"
 class TestSkillsMetadata(unittest.TestCase):
     def test_all_skills_have_valid_frontmatter_and_files(self) -> None:
         skill_dirs = sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir())
-        self.assertGreaterEqual(len(skill_dirs), 3)
+        self.assertGreaterEqual(len(skill_dirs), 4)
 
         for sdir in skill_dirs:
             skill_md = sdir / "SKILL.md"
