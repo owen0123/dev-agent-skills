@@ -2,19 +2,22 @@
 
 A focused collection of practical, zero-dependency **AI Agent Skills** following the open [`SKILL.md`](https://skills.sh/) specification — backed by deterministic Python CLI tools and unit tests so coding agents verify instead of guessing.
 
-## Install
+## Quick Pick by Category
 
-Install all skills into Claude Code, Cursor, Antigravity, Codex, or Gemini CLI using the Skills CLI:
+Install everything at once or pick only the category/skill you need:
 
 ```bash
 npx skills add owen0123/dev-agent-skills
 ```
 
-Or install an individual skill:
+| Category | Skill | What It Solves | Install Individually |
+|---|---|---|---|
+| **AI / ML & Research** | [`ml-code-audit`](#1-ml-code-audit--mldl-hygiene--data-leakage-auditor) | Catch pre-split leakage, metric traps & PyTorch loop bugs in `.py`/`.ipynb` | `npx skills add owen0123/dev-agent-skills --skill ml-code-audit` |
+| **AI / ML & Research** | [`clean-matplotlib`](#3-clean-matplotlib--publication-grade-charts--latex-tables) | Lint plot slop, apply Okabe-Ito palettes & export LaTeX `booktabs` tables | `npx skills add owen0123/dev-agent-skills --skill clean-matplotlib` |
+| **Multi-Agent Workflows** | [`multi-agent-handoff`](#4-multi-agent-handoff--boss---worker-git-worktree-orchestrator) | Isolate worker edits in `git worktree` branches with scope/test verification | `npx skills add owen0123/dev-agent-skills --skill multi-agent-handoff` |
+| **Thailand Dev** | [`thai-dev-utils`](#2-thai-dev-utils--thailand-developer-integration-helpers) | PromptPay EMVCo QR + CRC-16, Thai ID Mod-11, พ.ศ. dates & LINE Flex JSON | `npx skills add owen0123/dev-agent-skills --skill thai-dev-utils` |
 
-```bash
-npx skills add owen0123/dev-agent-skills --skill multi-agent-handoff
-```
+> Compatible with Antigravity, Claude Code, Cursor, Codex, and Gemini CLI.
 
 ---
 
